@@ -1,0 +1,15 @@
+        '{{ slug }}' => [
+            'name' => '{{ name }}',
+            'title' => '{{ title }}',
+            'description' => '{{ description }}',
+            'icon' => 'cube',
+            'enabled' => true,
+            'provider' => Modules\{{ name }}\Providers\{{ name }}ServiceProvider::class,
+            'key_files' => [
+                'modules/{{ name }}/Providers/{{ name }}ServiceProvider.php',
+                'modules/{{ name }}/Routes/web.php',
+                'modules/{{ name }}/Http/Controllers/{{ name }}Controller.php',
+                'modules/{{ name }}/Resources/views/index.blade.php',
+            ],
+        ],
+

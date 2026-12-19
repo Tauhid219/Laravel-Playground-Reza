@@ -1,0 +1,39 @@
+# {{ title }}
+
+> Module `{{ name }}` · slug `{{ slug }}` · live demo: `/demo/{{ slug }}`
+
+## 1. What it is
+
+TODO: 2–3 lines.
+
+## 2. When to use it in real projects
+
+TODO
+
+## 3. Files involved
+
+| File | Role |
+|---|---|
+| `modules/{{ name }}/Providers/{{ name }}ServiceProvider.php` | Wires the module into Laravel |
+| `modules/{{ name }}/Routes/web.php` | Demo routes (`demo.{{ slug }}.*`) |
+| `modules/{{ name }}/Http/Controllers/{{ name }}Controller.php` | Demo page controller |
+| `modules/{{ name }}/Resources/views/index.blade.php` | Demo page view |
+| `modules/{{ name }}/Tests/Feature/{{ name }}Test.php` | Feature tests |
+
+## 4. How to implement it in a normal (non-modular) Laravel project
+
+TODO: step by step.
+
+## 5. Artisan commands
+
+```bash
+php artisan test --filter={{ name }}
+```
+
+## 6. Common mistakes and gotchas
+
+TODO
+
+## 7. Official docs
+
+TODO: https://laravel.com/docs/13.x/...

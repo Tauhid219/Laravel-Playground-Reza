@@ -1,0 +1,21 @@
+<?php
+
+namespace Modules\{{ name }}\Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+/**
+ * Concept: a module seeder.
+ *
+ * Database\Seeders\DatabaseSeeder finds this class by naming convention
+ * (Modules\{Name}\Database\Seeders\{Name}Seeder) and runs it only while the
+ * module is enabled. Run it alone with:
+ *   php artisan db:seed --class="Modules\{{ name }}\Database\Seeders\{{ name }}Seeder"
+ */
+class {{ name }}Seeder extends Seeder
+{
+    public function run(): void
+    {
+        //
+    }
+}

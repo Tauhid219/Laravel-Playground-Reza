@@ -1,0 +1,23 @@
+<?php
+
+use App\Models\User;
+use Illuminate\Support\Facades\Route;
+
+beforeEach(fn () => $this->skipIfModuleDisabled('{{ slug }}'));
+
+it('redirects guests to the login page', function () {
+    $this->get(route('demo.{{ slug }}.index'))->assertRedirect(route('login'));
+});
+
+it('renders the demo page for a verified user', function () {
+    $this->actingAs(User::factory()->create())
+        ->get(route('demo.{{ slug }}.index'))
+        ->assertOk()
+        ->assertSee('{{ title }}');
+});
+
+it('removes the demo route when the module is disabled', function () {
+    $this->rebootWithModulesDisabled('{{ slug }}');
+
+    expect(Route::has('demo.{{ slug }}.index'))->toBeFalse();
+});

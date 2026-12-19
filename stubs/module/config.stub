@@ -1,0 +1,15 @@
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| {{ title }} settings
+|--------------------------------------------------------------------------
+|
+| Merged by {{ name }}ServiceProvider::register() with mergeConfigFrom(),
+| so these values are read as config('{{ slug }}.key').
+|
+*/
+
+return [
+    //
+];

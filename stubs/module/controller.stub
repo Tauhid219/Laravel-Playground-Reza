@@ -1,0 +1,19 @@
+<?php
+
+namespace Modules\{{ name }}\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+use Illuminate\View\View;
+
+/**
+ * Concept: the {{ title }} demo page.
+ */
+class {{ name }}Controller extends Controller
+{
+    public function __invoke(): View
+    {
+        // 📘 CONCEPT: Namespaced view — '{{ slug }}::index' means "index.blade.php in the
+        // folder registered for {{ slug }}" (see loadViewsFrom in the module provider).
+        return view('{{ slug }}::index');
+    }
+}

@@ -1,0 +1,21 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use Modules\{{ name }}\Http\Controllers\{{ name }}Controller;
+
+/*
+|--------------------------------------------------------------------------
+| {{ title }} routes
+|--------------------------------------------------------------------------
+|
+| {{ name }}ServiceProvider loads this file inside a group with:
+|   prefix     demo/{{ slug }}
+|   name       demo.{{ slug }}.
+|   middleware web, auth, verified
+|
+| So '/' below is /demo/{{ slug }} and 'index' is route('demo.{{ slug }}.index').
+| The dashboard's "Live demo" button links to demo.{{ slug }}.index.
+|
+*/
+
+Route::get('/', {{ name }}Controller::class)->name('index');
