@@ -1,5 +1,7 @@
 <?php
 
+use Modules\Core\Providers\CoreServiceProvider;
+
 /*
 |--------------------------------------------------------------------------
 | Module registry: the single source of truth
@@ -32,6 +34,24 @@
 return [
 
     'modules' => [
+
+        'core' => [
+            'name' => 'Core',
+            'title' => 'Core',
+            'description' => 'Feature dashboard: one card per enabled module, built from config/modules.php.',
+            'icon' => 'home',
+            'enabled' => true,
+            // Core owns /dashboard (Fortify's post-login page), so it can't be switched off.
+            'required' => true,
+            'provider' => CoreServiceProvider::class,
+            'key_files' => [
+                'modules/Core/Providers/CoreServiceProvider.php',
+                'modules/Core/Http/Controllers/DashboardController.php',
+                'modules/Core/Resources/views/dashboard.blade.php',
+                'app/Providers/ModuleServiceProvider.php',
+                'app/Support/ModuleRegistry.php',
+            ],
+        ],
 
         // [make:module] New modules are inserted above this line. Do not remove it.
 

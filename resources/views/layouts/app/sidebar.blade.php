@@ -16,6 +16,24 @@
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
+
+                {{-- 📘 CONCEPT: Menu built from config/modules.php — a disabled module has no entry here and no route. --}}
+                @php($demoModules = app(\App\Support\ModuleRegistry::class)->demos()->filter(fn ($module, $slug) => Route::has("demo.{$slug}.index")))
+
+                @if ($demoModules->isNotEmpty())
+                    <flux:sidebar.group :heading="__('Modules')" class="grid">
+                        @foreach ($demoModules as $slug => $module)
+                            <flux:sidebar.item
+                                :icon="$module['icon'] ?? 'cube'"
+                                :href="route('demo.'.$slug.'.index')"
+                                :current="request()->routeIs('demo.'.$slug.'.*')"
+                                wire:navigate
+                            >
+                                {{ $module['title'] }}
+                            </flux:sidebar.item>
+                        @endforeach
+                    </flux:sidebar.group>
+                @endif
             </flux:sidebar.nav>
 
             <flux:spacer />
