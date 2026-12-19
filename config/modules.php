@@ -1,6 +1,7 @@
 <?php
 
 use Modules\Core\Providers\CoreServiceProvider;
+use Modules\HelloModule\Providers\HelloModuleServiceProvider;
 
 /*
 |--------------------------------------------------------------------------
@@ -50,6 +51,22 @@ return [
                 'modules/Core/Resources/views/dashboard.blade.php',
                 'app/Providers/ModuleServiceProvider.php',
                 'app/Support/ModuleRegistry.php',
+            ],
+        ],
+
+        'hello-module' => [
+            'name' => 'HelloModule',
+            'title' => 'Hello Module',
+            'description' => 'The smallest possible module: proves that route, view, migration, factory, seeder, Livewire, tests and enable/disable all work.',
+            'icon' => 'hand-raised',
+            'enabled' => true,
+            'provider' => HelloModuleServiceProvider::class,
+            'key_files' => [
+                'modules/HelloModule/Providers/HelloModuleServiceProvider.php',
+                'modules/HelloModule/Models/Greeting.php',
+                'modules/HelloModule/Database/Factories/GreetingFactory.php',
+                'modules/HelloModule/Livewire/WaveCounter.php',
+                'modules/HelloModule/Tests/Feature/HelloModuleTest.php',
             ],
         ],
 
