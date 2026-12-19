@@ -14,9 +14,12 @@ use Tests\TestCase;
 |
 */
 
+// Module tests live outside tests/, so they are bound with a glob relative to
+// this file. Without this they would run on Pest's bare PHPUnit TestCase,
+// with no Laravel app, no $this->get() and no database.
 pest()->extend(TestCase::class)
     ->use(RefreshDatabase::class)
-    ->in('Feature');
+    ->in('Feature', '../modules/*/Tests');
 
 /*
 |--------------------------------------------------------------------------
