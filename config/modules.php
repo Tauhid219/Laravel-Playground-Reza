@@ -6,6 +6,7 @@ use Modules\Core\Providers\CoreServiceProvider;
 use Modules\HelloModule\Providers\HelloModuleServiceProvider;
 use Modules\LivewireBasics\Providers\LivewireBasicsServiceProvider;
 use Modules\Routing\Providers\RoutingServiceProvider;
+use Modules\Validation\Providers\ValidationServiceProvider;
 
 /*
 |--------------------------------------------------------------------------
@@ -134,6 +135,21 @@ return [
                 'modules/LivewireBasics/Livewire/EntryList.php',
                 'modules/LivewireBasics/Http/Controllers/GuestbookController.php',
                 'modules/LivewireBasics/Http/Requests/StoreGuestbookEntryRequest.php',
+            ],
+        ],
+
+        'validation' => [
+            'name' => 'Validation',
+            'title' => 'Validation',
+            'description' => 'Form Requests, built-in and conditional rules, a custom rule class, custom messages and error display.',
+            'icon' => 'shield-check',
+            'enabled' => true,
+            'provider' => ValidationServiceProvider::class,
+            'key_files' => [
+                'modules/Validation/Http/Requests/RegisterForEventRequest.php',
+                'modules/Validation/Rules/BangladeshiMobileNumber.php',
+                'modules/Validation/Http/Controllers/EventRegistrationController.php',
+                'modules/Validation/Resources/views/index.blade.php',
             ],
         ],
 

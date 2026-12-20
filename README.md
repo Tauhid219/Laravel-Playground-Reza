@@ -69,6 +69,7 @@ docs/                    architecture notes
 | [Controllers](modules/Controllers/README.md) | `/demo/controllers` | Resource, invokable and plain controllers, DI, controller middleware |
 | [Blade](modules/Blade/README.md) | `/demo/blade` | Layouts (component vs `@extends`), components, slots, directives, custom directives |
 | [LivewireBasics](modules/LivewireBasics/README.md) | `/demo/livewire-basics` | Properties, actions, validation, events; the same form as a controller and as Livewire |
+| [Validation](modules/Validation/README.md) | `/demo/validation` | Form Requests, built-in/conditional/array rules, custom rule, error display |
 
 ## Everyday commands
 
