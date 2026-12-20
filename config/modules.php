@@ -2,6 +2,7 @@
 
 use Modules\Core\Providers\CoreServiceProvider;
 use Modules\HelloModule\Providers\HelloModuleServiceProvider;
+use Modules\Routing\Providers\RoutingServiceProvider;
 
 /*
 |--------------------------------------------------------------------------
@@ -67,6 +68,21 @@ return [
                 'modules/HelloModule/Database/Factories/GreetingFactory.php',
                 'modules/HelloModule/Livewire/WaveCounter.php',
                 'modules/HelloModule/Tests/Feature/HelloModuleTest.php',
+            ],
+        ],
+
+        'routing' => [
+            'name' => 'Routing',
+            'title' => 'Routing',
+            'description' => 'Named routes, groups, parameters and constraints, route model binding (implicit, custom key, explicit), redirects and a scoped fallback.',
+            'icon' => 'map',
+            'enabled' => true,
+            'provider' => RoutingServiceProvider::class,
+            'key_files' => [
+                'modules/Routing/Routes/web.php',
+                'modules/Routing/Providers/RoutingServiceProvider.php',
+                'modules/Routing/Http/Controllers/RouteDemoController.php',
+                'modules/Routing/Models/Article.php',
             ],
         ],
 
