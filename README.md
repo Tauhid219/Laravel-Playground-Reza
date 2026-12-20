@@ -68,6 +68,7 @@ docs/                    architecture notes
 | [Routing](modules/Routing/README.md) | `/demo/routing` | Named routes, groups, parameters, constraints, model binding, redirects, fallback |
 | [Controllers](modules/Controllers/README.md) | `/demo/controllers` | Resource, invokable and plain controllers, DI, controller middleware |
 | [Blade](modules/Blade/README.md) | `/demo/blade` | Layouts (component vs `@extends`), components, slots, directives, custom directives |
+| [LivewireBasics](modules/LivewireBasics/README.md) | `/demo/livewire-basics` | Properties, actions, validation, events; the same form as a controller and as Livewire |
 
 ## Everyday commands
 

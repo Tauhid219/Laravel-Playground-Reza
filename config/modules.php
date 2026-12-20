@@ -4,6 +4,7 @@ use Modules\Blade\Providers\BladeServiceProvider;
 use Modules\Controllers\Providers\ControllersServiceProvider;
 use Modules\Core\Providers\CoreServiceProvider;
 use Modules\HelloModule\Providers\HelloModuleServiceProvider;
+use Modules\LivewireBasics\Providers\LivewireBasicsServiceProvider;
 use Modules\Routing\Providers\RoutingServiceProvider;
 
 /*
@@ -117,6 +118,22 @@ return [
                 'modules/Blade/Resources/views/components/alert.blade.php',
                 'modules/Blade/Resources/views/layouts/classic.blade.php',
                 'modules/Blade/Resources/views/index.blade.php',
+            ],
+        ],
+
+        'livewire-basics' => [
+            'name' => 'LivewireBasics',
+            'title' => 'Livewire Basics',
+            'description' => 'Livewire properties, actions and validation, next to the same form built with a classic controller.',
+            'icon' => 'bolt',
+            'enabled' => true,
+            'provider' => LivewireBasicsServiceProvider::class,
+            'key_files' => [
+                'modules/LivewireBasics/Livewire/Counter.php',
+                'modules/LivewireBasics/Livewire/GuestbookForm.php',
+                'modules/LivewireBasics/Livewire/EntryList.php',
+                'modules/LivewireBasics/Http/Controllers/GuestbookController.php',
+                'modules/LivewireBasics/Http/Requests/StoreGuestbookEntryRequest.php',
             ],
         ],
 
