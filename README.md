@@ -66,6 +66,7 @@ docs/                    architecture notes
 | [Core](modules/Core/README.md) | `/dashboard` | Feature dashboard and menu built from `config/modules.php` |
 | [HelloModule](modules/HelloModule/README.md) | `/demo/hello-module` | The full module pipeline: route, view, migration, factory, seeder, Livewire, tests |
 | [Routing](modules/Routing/README.md) | `/demo/routing` | Named routes, groups, parameters, constraints, model binding, redirects, fallback |
+| [Controllers](modules/Controllers/README.md) | `/demo/controllers` | Resource, invokable and plain controllers, DI, controller middleware |
 
 ## Everyday commands
 

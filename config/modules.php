@@ -1,5 +1,6 @@
 <?php
 
+use Modules\Controllers\Providers\ControllersServiceProvider;
 use Modules\Core\Providers\CoreServiceProvider;
 use Modules\HelloModule\Providers\HelloModuleServiceProvider;
 use Modules\Routing\Providers\RoutingServiceProvider;
@@ -83,6 +84,22 @@ return [
                 'modules/Routing/Providers/RoutingServiceProvider.php',
                 'modules/Routing/Http/Controllers/RouteDemoController.php',
                 'modules/Routing/Models/Article.php',
+            ],
+        ],
+
+        'controllers' => [
+            'name' => 'Controllers',
+            'title' => 'Controllers',
+            'description' => 'Resource, invokable (single action) and plain controllers grouped with Route::controller(), with dependency injection and controller middleware.',
+            'icon' => 'arrows-right-left',
+            'enabled' => true,
+            'provider' => ControllersServiceProvider::class,
+            'key_files' => [
+                'modules/Controllers/Routes/web.php',
+                'modules/Controllers/Http/Controllers/NoteController.php',
+                'modules/Controllers/Http/Controllers/NoteStatsController.php',
+                'modules/Controllers/Http/Controllers/PageController.php',
+                'modules/Controllers/Http/Requests/StoreNoteRequest.php',
             ],
         ],
 
