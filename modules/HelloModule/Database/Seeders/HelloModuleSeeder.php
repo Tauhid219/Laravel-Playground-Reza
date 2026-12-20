@@ -17,6 +17,12 @@ class HelloModuleSeeder extends Seeder
 {
     public function run(): void
     {
+        // 📘 CONCEPT: Idempotent seeder — `php artisan db:seed` may run more than once. Seed only
+        // an empty table, so a second run neither duplicates rows nor breaks unique columns.
+        if (Greeting::query()->exists()) {
+            return;
+        }
+
         Greeting::factory()->create([
             'message' => 'Hello from a module! This row was created by HelloModuleSeeder.',
             'author' => 'HelloModule',

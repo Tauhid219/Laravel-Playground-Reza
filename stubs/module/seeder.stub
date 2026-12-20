@@ -16,6 +16,7 @@ class {{ name }}Seeder extends Seeder
 {
     public function run(): void
     {
-        //
+        // Keep it idempotent: db:seed may run twice. Return early when the table
+        // already has rows, e.g. if (Post::query()->exists()) { return; }
     }
 }
