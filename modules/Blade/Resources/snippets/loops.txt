@@ -1,0 +1,11 @@
+@foreach ($fruits as $fruit)
+    <li @class(['font-bold' => $loop->first, 'italic' => $loop->last])>
+        {{ $loop->iteration }}/{{ $loop->count }} {{ $fruit }}
+    </li>
+@endforeach
+
+@forelse ($emptyList as $item)
+    <li>{{ $item }}</li>
+@empty
+    <li>Nothing here.</li>
+@endforelse

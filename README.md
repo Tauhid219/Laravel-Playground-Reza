@@ -67,6 +67,7 @@ docs/                    architecture notes
 | [HelloModule](modules/HelloModule/README.md) | `/demo/hello-module` | The full module pipeline: route, view, migration, factory, seeder, Livewire, tests |
 | [Routing](modules/Routing/README.md) | `/demo/routing` | Named routes, groups, parameters, constraints, model binding, redirects, fallback |
 | [Controllers](modules/Controllers/README.md) | `/demo/controllers` | Resource, invokable and plain controllers, DI, controller middleware |
+| [Blade](modules/Blade/README.md) | `/demo/blade` | Layouts (component vs `@extends`), components, slots, directives, custom directives |
 
 ## Everyday commands
 

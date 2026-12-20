@@ -1,0 +1,9 @@
+{{-- Push to a stack defined in the layout; @once prevents duplicates --}}
+@once
+    @push('demo-notes')
+        <li>Pushed once, even inside a loop.</li>
+    @endpush
+@endonce
+
+{{-- In the layout (or any view rendered later) --}}
+@stack('demo-notes')

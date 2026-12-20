@@ -1,0 +1,8 @@
+{{-- Registered in BladeServiceProvider::registerDirectives() --}}
+@bdt($price)
+
+@moduleEnabled('hello-module')
+    Hello Module is on.
+@else
+    Hello Module is off.
+@endmoduleEnabled

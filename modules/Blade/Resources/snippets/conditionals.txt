@@ -1,0 +1,10 @@
+@switch($status)
+    @case('pending') Waiting @break
+    @case('shipped') On the way @break
+    @default Unknown
+@endswitch
+
+@auth Logged in as {{ auth()->user()->name }} @endauth
+@unless ($fruits === []) The list is not empty. @endunless
+@isset($price) Price is set. @endisset
+@empty($emptyList) $emptyList is empty. @endempty

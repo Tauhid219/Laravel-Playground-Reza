@@ -1,5 +1,6 @@
 <?php
 
+use Modules\Blade\Providers\BladeServiceProvider;
 use Modules\Controllers\Providers\ControllersServiceProvider;
 use Modules\Core\Providers\CoreServiceProvider;
 use Modules\HelloModule\Providers\HelloModuleServiceProvider;
@@ -100,6 +101,22 @@ return [
                 'modules/Controllers/Http/Controllers/NoteStatsController.php',
                 'modules/Controllers/Http/Controllers/PageController.php',
                 'modules/Controllers/Http/Requests/StoreNoteRequest.php',
+            ],
+        ],
+
+        'blade' => [
+            'name' => 'Blade',
+            'title' => 'Blade',
+            'description' => 'Classic @extends layouts vs component layouts, class and anonymous components, slots, attributes and the most useful directives.',
+            'icon' => 'code-bracket',
+            'enabled' => true,
+            'provider' => BladeServiceProvider::class,
+            'key_files' => [
+                'modules/Blade/Providers/BladeServiceProvider.php',
+                'modules/Blade/View/Components/StatCard.php',
+                'modules/Blade/Resources/views/components/alert.blade.php',
+                'modules/Blade/Resources/views/layouts/classic.blade.php',
+                'modules/Blade/Resources/views/index.blade.php',
             ],
         ],
 

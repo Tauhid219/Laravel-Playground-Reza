@@ -1,0 +1,10 @@
+{{-- Anonymous component: Resources/views/components/alert.blade.php --}}
+<x-blade::alert type="warning" class="mt-2" id="stock-alert">
+    <x-slot:title>Low stock</x-slot:title>
+    Only 3 mangoes left.
+</x-blade::alert>
+
+{{-- Class component: View/Components/StatCard.php --}}
+<x-blade::stat-card label="Orders today" :value="42" :change="12.5" />
+<x-blade::stat-card label="Refunds" :value="3" :change="-4" />
+<x-blade::stat-card label="" :value="0" />   {{-- shouldRender() is false: nothing --}}

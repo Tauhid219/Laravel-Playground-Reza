@@ -1,0 +1,6 @@
+{{ $untrustedHtml }}      {{-- escaped with htmlspecialchars(): safe --}}
+{!! $untrustedHtml !!}    {{-- raw: only for HTML you trust, never user input --}}
+@{{ this is printed literally }}
+@verbatim
+    {{ not compiled }} inside a whole block
+@endverbatim
